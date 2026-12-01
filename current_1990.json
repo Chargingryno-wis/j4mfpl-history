@@ -1802,7 +1802,7 @@
       "holders": [
         "CHC",
         "CHC",
-        "TEX",
+        "SEA",
         "CHC",
         "NYN",
         "CHC"
@@ -2023,7 +2023,7 @@
       "holders": [
         "SFQ",
         "SFQ",
-        "SEA",
+        "CHI",
         "SFQ",
         "SFQ",
         "BAL"
@@ -2155,32 +2155,30 @@
         "original": "KCM",
         "round": 1,
         "holder": "SEA",
-        "status": "Executed Whitson exchange; KCM first delivered to SEA. Return third remains unconfirmed pending reconciliation of the earlier accepted trade, per Chad December1.",
+        "status": "Executed Whitson exchange; KCM first CHI to SEA and SFQ third SEA to CHI. Pick chain reconciled and authorized by Chad December1.",
         "source": "https://www.whatifsports.com/mlb-l/trade_history.asp"
-      }
-    ],
-    "disputes": [
+      },
       {
         "deal_id": "wis-146049-2026-11-01-2100-TEX-SEA",
-        "originals": [
-          "NYN",
-          "CHC"
-        ],
+        "original": "CHC",
         "round": 3,
-        "status": "Unresolved pick identity",
-        "note": "Texas and Seattle executed the Howard Johnson / Casey Candaele trade November 1. Their confirmed October 28 agreement names SFQ and CHC 1991 thirds; the execution note instead names NYN and SFQ thirds. NYN third is already held by NYE in the reconciled baseline. SFQ third is credited to SEA from this exchange; its later proposed delivery to CHI is not confirmed, per Chad December1 pending reconciliation of the earlier accepted trade. CHC third remains with TEX and NYN third with NYE pending correction; the disputed execution note is preserved, not certified as a valid NYN transfer."
+        "holder": "SEA",
+        "status": "Executed Johnson/Candaele exchange; confirmed October28 agreement names CHC and SFQ 1991 thirds. Texas October6 inventory and NYN October31 correction support CHC; reconciled with Chad December1.",
+        "source": "https://www.whatifsports.com/forums/Posts.aspx?topicID=530517&page=94",
+        "execution_note": "Tex sends the 1991 NYN 3rd and SF 3rd we own.",
+        "note": "NYN in execution note treated as clerical misidentification; raw wording preserved. NYN third remains NYE."
       },
       {
         "deal_id": "wis-146049-2026-11-30-1600-CHI-SEA",
-        "originals": [
-          "SFQ",
-          "SEA"
-        ],
+        "original": "SFQ",
         "round": 3,
-        "status": "Return pick unconfirmed; earlier accepted trade requires reconciliation",
-        "note": "The Whitson execution note names “SEA 3rd”. Chad identified SFQ as the intended third, then instructed December1 not to consider SFQ third confirmed with CHI because the other trade was accepted before Whitson. Retain SFQ third with its last verified holder SEA pending reconciliation; do not certify delivery to CHI. SEA own third remains with BOS."
+        "holder": "CHI",
+        "status": "Executed Whitson exchange; Chad authorized SFQ third SEA to CHI after confirming prior TEX-to-SEA chain December1.",
+        "source": "Chad direct clarification and authorization, December1,2026",
+        "execution_note": "+KC 1st round pick to SEA +SEA 3rd to CHI"
       }
     ],
+    "disputes": [],
     "notes": [
       "Chicago’s 1991 fourth belongs to BAL under the October 24 confirmed AAA exchange; NYE’s 1991 fifth belongs to HOU under the October 25 confirmed AAA exchange.",
       "BAL’s 1991 fifth moved to SFQ in the executed November 1 Curt Young trade.",
@@ -2190,7 +2188,8 @@
       "Executed November 14 at 3 PM: Chicago sent Jay Buhner, R.J. Reynolds and its 1991 second to Detroit for Darryl Strawberry and Detroit’s 1991 first. At that execution Chicago held CHI, DET and KCM firsts; Detroit holds the CHI second.",
       "Executed November 15 at 7 PM: Philadelphia sent Andres Thomas, Bert Blyleven and its 1991 third to Kansas City for Garry Templeton. KCM holds the PHI third.",
       "Executed November 16 at 2 AM: Chicago sent Jack Clark, Harold Baines and Mike Scott to New York Eagles for Tim Raines and Bud Black. The execution note reads “+ NYE 4th in 92”; this is a 1992 right, separate from the 1991 board. The earlier Danny Cox / NYE 1991 third proposal remains pending.",
-      "Executed November30 at4PM: Chicago sent Clay Parker, Don Carman, Ken Patterson and KCM 1991 first to Seattle for Ed Whitson. KCM first is credited to SEA; Chicago holds CHI and DET firsts. The intended return third was identified as SFQ, but Chad instructed December1 to withhold confirmation with CHI until the earlier accepted trade is reconciled. SFQ third remains provisionally with SEA; SEA own third remains with BOS."
+      "Reconciled November1 Johnson/Candaele exchange: Texas sent CHC and SFQ 1991 thirds to Seattle under the confirmed October28 agreement. Texas’s October6 inventory distinguishes its 1990 NYN third from its 1991 CHC third; NYN’s October31 post identifies the trade-pool error. The execution note’s NYN label is preserved as a clerical misidentification. NYN 1991 third remains with NYE. Chad approved this reconciliation December1.",
+      "Executed November30 at4PM: Chicago sent Clay Parker, Don Carman, Ken Patterson and KCM 1991 first to Seattle for Ed Whitson and SFQ 1991 third. Chad authorized the later SFQ-third transfer after reconciling the earlier Texas–Seattle trade December1. Chicago holds CHI and DET firsts plus SFQ third; Seattle holds KCM first and CHC third. SEA own third remains BOS."
     ],
     "pending": [
       {
