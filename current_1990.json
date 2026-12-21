@@ -1932,7 +1932,7 @@
       "holders": [
         "NYE",
         "NYE",
-        "NYE",
+        "CHI",
         "CHI",
         "HOU",
         "NYE"
@@ -2198,14 +2198,6 @@
         "source": "https://www.whatifsports.com/forums/Posts.aspx?topicID=530517&page=95"
       },
       {
-        "deal_id": "review-hold-NYE-third-pending-Cox",
-        "original": "NYE",
-        "round": 3,
-        "holder": "NYE",
-        "status": "Retained pending confirmation: source board lists CHI but November13 Cox proposal has no Chicago confirmation or execution in reviewed sources.",
-        "source": "https://www.whatifsports.com/forums/Posts.aspx?topicID=530517&page=94"
-      },
-      {
         "deal_id": "forum-2026-12-21-NYN-CHI-fourths",
         "original": "KCM",
         "round": 4,
@@ -2222,6 +2214,14 @@
         "status": "Confirmed directly by Chad December21: KCM and NYE1991 fourths transfer from NYN to CHI in exchange for CHI1992 third to NYN. The1992 right is separate from1991 holdings.",
         "source": "Chad direct confirmation in this chat, December21,2026",
         "corroborating_source": "https://www.whatifsports.com/forums/Posts.aspx?topicID=530517&page=95"
+      },
+      {
+        "deal_id": "forum-2026-11-13-NYE-CHI-Cox",
+        "original": "NYE",
+        "round": 3,
+        "holder": "CHI",
+        "status": "Confirmed directly by Chad December21: NYE1991 third belongs to CHI in exchange for IR pitcher Danny Cox under the November13 agreement. Earlier confirmation hold removed.",
+        "source": "Chad direct confirmation in this chat, December21,2026"
       }
     ],
     "disputes": [],
@@ -2230,27 +2230,19 @@
       "BAL’s 1991 fifth moved to SFQ in the executed November 1 Curt Young trade.",
       "TOR’s 1991 round-2 AAA slots were confirmed to NYE for unused 1990 AAA choices; these are separate from regular-round pick rights.",
       "Executed November 14: Chicago sent Les Lancaster, Juan Agosto and Baltimore’s 1991 first back to Baltimore for Norm Charlton. BAL holds its own first; Chicago retained CHI and KCM firsts at that execution.",
-      "Pending agreement: NYE posted its 1991 third to CHI for IR player Danny Cox November 13. Chicago confirmation has not been posted in the reviewed thread and no WIS execution is shown. The NYE third remains credited to NYE pending confirmation.",
       "Executed November 14 at 3 PM: Chicago sent Jay Buhner, R.J. Reynolds and its 1991 second to Detroit for Darryl Strawberry and Detroit’s 1991 first. At that execution Chicago held CHI, DET and KCM firsts; Detroit holds the CHI second.",
       "Executed November 15 at 7 PM: Philadelphia sent Andres Thomas, Bert Blyleven and its 1991 third to Kansas City for Garry Templeton. KCM holds the PHI third.",
-      "Executed November 16 at 2 AM: Chicago sent Jack Clark, Harold Baines and Mike Scott to New York Eagles for Tim Raines and Bud Black. The execution note reads “+ NYE 4th in 92”; this is a 1992 right, separate from the 1991 board. The earlier Danny Cox / NYE 1991 third proposal remains pending.",
+      "Executed November 16 at 2 AM: Chicago sent Jack Clark, Harold Baines and Mike Scott to New York Eagles for Tim Raines and Bud Black. The execution note reads “+ NYE 4th in 92”; this is a 1992 right, separate from the 1991 board. The separate Cox trade was confirmed directly by Chad December21.",
       "Reconciled November1 Johnson/Candaele exchange: Texas sent CHC and SFQ 1991 thirds to Seattle under the confirmed October28 agreement. Texas’s October6 inventory distinguishes its 1990 NYN third from its 1991 CHC third; NYN’s October31 post identifies the trade-pool error. The execution note’s NYN label is preserved as a clerical misidentification. NYN 1991 third remains with NYE. Chad approved this reconciliation December1.",
       "Executed November30 at4PM: Chicago sent Clay Parker, Don Carman, Ken Patterson and KCM 1991 first to Seattle for Ed Whitson and SFQ 1991 third. Chad authorized the later SFQ-third transfer after reconciling the earlier Texas–Seattle trade December1. Chicago holds CHI and DET firsts plus SFQ third; Seattle holds KCM first and CHC third. SEA own third remains BOS.",
       "Confirmed December18: NYN transfers previously acquired CHC 1991 fifth to Newark for Alfredo Griffin. These are confirmed offseason agreements; no in-season WIS roster transfer is inferred.",
       "Confirmed December18 by K123456789: TEX 1991 fourth from NYN to Cleveland for Tim Teufel and Tom Edens. Proposal says NYT but names K123456789 as confirming counterparty; baseline credits TEX fourth to NYN. Preserve raw wording; no NYT transfer certified. These are confirmed offseason agreements; no in-season WIS roster transfer is inferred.",
       "Pending December21: Cornhuskers offer Rick Sutcliffe to San Diego for San Diego 1991 third; awaiting The_Creeper confirmation. HOU franchise right remains HOU.",
       "Confirmed December21 by Kermit: NYN sends Wally Backman and NYN1992 fourth to STL for Willie Randolph and Greg Cadaret. This is an offseason agreement and a separate future1992 right; no1991 holding or current-season membership change is inferred.",
-      "Confirmed directly by Chad December21: KCM and NYE1991 fourths transfer from NYN to CHI in exchange for CHI1992 third to NYN. The1992 right is separate from1991 holdings."
+      "Confirmed directly by Chad December21: KCM and NYE1991 fourths transfer from NYN to CHI in exchange for CHI1992 third to NYN. The1992 right is separate from1991 holdings.",
+      "Confirmed directly by Chad December21: NYE1991 third belongs to CHI in exchange for IR pitcher Danny Cox under the November13 agreement. Earlier confirmation hold removed."
     ],
     "pending": [
-      {
-        "deal_id": "forum-2026-11-13-NYE-CHI-Cox",
-        "original": "NYE",
-        "round": 3,
-        "proposed_holder": "CHI",
-        "status": "Posted by NYE; awaiting Chicago confirmation; not in WIS trade history",
-        "source": "https://www.whatifsports.com/forums/Posts.aspx?topicID=530517&page=94"
-      },
       {
         "deal_id": "forum-2026-12-21-CHC-HOU-Sutcliffe",
         "original": "HOU",
