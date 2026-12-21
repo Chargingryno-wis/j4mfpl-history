@@ -1932,7 +1932,7 @@
       "holders": [
         "NYE",
         "NYE",
-        "CHI",
+        "NYE",
         "NYN",
         "HOU",
         "NYE"
@@ -2196,6 +2196,14 @@
         "holder": "CLE",
         "status": "Confirmed December18 by K123456789: TEX 1991 fourth from NYN to Cleveland for Tim Teufel and Tom Edens. Proposal says NYT but names K123456789 as confirming counterparty; baseline credits TEX fourth to NYN. Preserve raw wording; no NYT transfer certified.",
         "source": "https://www.whatifsports.com/forums/Posts.aspx?topicID=530517&page=95"
+      },
+      {
+        "deal_id": "review-hold-NYE-third-pending-Cox",
+        "original": "NYE",
+        "round": 3,
+        "holder": "NYE",
+        "status": "Retained pending confirmation: source board lists CHI but November13 Cox proposal has no Chicago confirmation or execution in reviewed sources.",
+        "source": "https://www.whatifsports.com/forums/Posts.aspx?topicID=530517&page=94"
       }
     ],
     "disputes": [],
