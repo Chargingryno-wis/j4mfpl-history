@@ -1868,7 +1868,7 @@
         "SEA",
         "KCM",
         "KCM",
-        "NYN",
+        "CHI",
         "KCM",
         "KCM"
       ]
@@ -1933,7 +1933,7 @@
         "NYE",
         "NYE",
         "NYE",
-        "NYN",
+        "CHI",
         "HOU",
         "NYE"
       ]
@@ -2204,6 +2204,24 @@
         "holder": "NYE",
         "status": "Retained pending confirmation: source board lists CHI but November13 Cox proposal has no Chicago confirmation or execution in reviewed sources.",
         "source": "https://www.whatifsports.com/forums/Posts.aspx?topicID=530517&page=94"
+      },
+      {
+        "deal_id": "forum-2026-12-21-NYN-CHI-fourths",
+        "original": "KCM",
+        "round": 4,
+        "holder": "CHI",
+        "status": "Confirmed directly by Chad December21: KCM and NYE1991 fourths transfer from NYN to CHI in exchange for CHI1992 third to NYN. The1992 right is separate from1991 holdings.",
+        "source": "Chad direct confirmation in this chat, December21,2026",
+        "corroborating_source": "https://www.whatifsports.com/forums/Posts.aspx?topicID=530517&page=95"
+      },
+      {
+        "deal_id": "forum-2026-12-21-NYN-CHI-fourths",
+        "original": "NYE",
+        "round": 4,
+        "holder": "CHI",
+        "status": "Confirmed directly by Chad December21: KCM and NYE1991 fourths transfer from NYN to CHI in exchange for CHI1992 third to NYN. The1992 right is separate from1991 holdings.",
+        "source": "Chad direct confirmation in this chat, December21,2026",
+        "corroborating_source": "https://www.whatifsports.com/forums/Posts.aspx?topicID=530517&page=95"
       }
     ],
     "disputes": [],
@@ -2221,8 +2239,8 @@
       "Confirmed December18: NYN transfers previously acquired CHC 1991 fifth to Newark for Alfredo Griffin. These are confirmed offseason agreements; no in-season WIS roster transfer is inferred.",
       "Confirmed December18 by K123456789: TEX 1991 fourth from NYN to Cleveland for Tim Teufel and Tom Edens. Proposal says NYT but names K123456789 as confirming counterparty; baseline credits TEX fourth to NYN. Preserve raw wording; no NYT transfer certified. These are confirmed offseason agreements; no in-season WIS roster transfer is inferred.",
       "Pending December21: Cornhuskers offer Rick Sutcliffe to San Diego for San Diego 1991 third; awaiting The_Creeper confirmation. HOU franchise right remains HOU.",
-      "Pending December21: NYN offers KCM and NYE 1991 fourths to CHI for CHI 1992 third; awaiting Ryno confirmation. Both1991 fourths remain NYN.",
-      "Confirmed December21 by Kermit: NYN sends Wally Backman and NYN1992 fourth to STL for Willie Randolph and Greg Cadaret. This is an offseason agreement and a separate future1992 right; no1991 holding or current-season membership change is inferred."
+      "Confirmed December21 by Kermit: NYN sends Wally Backman and NYN1992 fourth to STL for Willie Randolph and Greg Cadaret. This is an offseason agreement and a separate future1992 right; no1991 holding or current-season membership change is inferred.",
+      "Confirmed directly by Chad December21: KCM and NYE1991 fourths transfer from NYN to CHI in exchange for CHI1992 third to NYN. The1992 right is separate from1991 holdings."
     ],
     "pending": [
       {
@@ -2240,22 +2258,17 @@
         "proposed_holder": "CHC",
         "status": "Pending December21: Cornhuskers offer Rick Sutcliffe to San Diego for San Diego 1991 third; awaiting The_Creeper confirmation. HOU franchise right remains HOU.",
         "source": "https://www.whatifsports.com/forums/Posts.aspx?topicID=530517&page=95"
-      },
+      }
+    ],
+    "future_rights": [
       {
         "deal_id": "forum-2026-12-21-NYN-CHI-fourths",
-        "original": "KCM",
-        "round": 4,
-        "proposed_holder": "CHI",
-        "status": "Pending December21: NYN offers KCM and NYE 1991 fourths to CHI for CHI 1992 third; awaiting Ryno confirmation. Both1991 fourths remain NYN.",
-        "source": "https://www.whatifsports.com/forums/Posts.aspx?topicID=530517&page=95"
-      },
-      {
-        "deal_id": "forum-2026-12-21-NYN-CHI-fourths",
-        "original": "NYE",
-        "round": 4,
-        "proposed_holder": "CHI",
-        "status": "Pending December21: NYN offers KCM and NYE 1991 fourths to CHI for CHI 1992 third; awaiting Ryno confirmation. Both1991 fourths remain NYN.",
-        "source": "https://www.whatifsports.com/forums/Posts.aspx?topicID=530517&page=95"
+        "draft_year": 1992,
+        "original": "CHI",
+        "round": 3,
+        "holder": "NYN",
+        "status": "Confirmed directly by Chad December21",
+        "source": "Chad direct confirmation in this chat"
       }
     ]
   },
