@@ -1,7 +1,7 @@
 {
   "season_year": 1990,
   "lid": 146049,
-  "captured_at": "2026-12-27T15:04:47.145Z",
+  "captured_at": "2026-12-28T14:59:56.265Z",
   "teams": [
     {
       "season_year": 1990,
@@ -2083,7 +2083,7 @@
     }
   ],
   "rights_review": {
-    "reviewed_at": "2026-12-27",
+    "reviewed_at": "2026-12-28",
     "source": "https://www.whatifsports.com/mlb-l/trade_history.asp?cLID=146049",
     "confirmed_updates": [
       {
@@ -2396,7 +2396,7 @@
     ],
     "posted_first_round": {
       "source": "https://www.whatifsports.com/forums/Posts.aspx?topicID=551688&page=1",
-      "reviewed_at": "2026-12-27",
+      "reviewed_at": "2026-12-28",
       "rows": [
         {
           "position": 1,
@@ -2434,7 +2434,7 @@
           "chain": "MIN",
           "holder": "MIN",
           "owner": "sinatra",
-          "player": "",
+          "player": "Ivan Rodriguez (C)",
           "time": "9:00 AM"
         },
         {
@@ -2447,7 +2447,7 @@
           "chain": "NWK",
           "holder": "NWK",
           "owner": "Trentonjoe",
-          "player": "",
+          "player": "Bernie Williams (OF)",
           "time": "9:30 AM"
         },
         {
@@ -2460,7 +2460,7 @@
           "chain": "NYN",
           "holder": "NYN",
           "owner": "K123456789",
-          "player": "",
+          "player": "Jim Thome (3B)",
           "time": "10:00 AM"
         },
         {
@@ -2473,7 +2473,7 @@
           "chain": "NYE>CHI",
           "holder": "CHI",
           "owner": "chargingryno",
-          "player": "",
+          "player": "Chuck Knoblauch (2B)",
           "time": "10:30 AM"
         },
         {
@@ -2486,7 +2486,7 @@
           "chain": "MON",
           "holder": "MON",
           "owner": "SteveBobLDN",
-          "player": "",
+          "player": "Kenny Lofton (OF)",
           "time": "11:00 AM"
         },
         {
@@ -5794,7 +5794,7 @@
   "formula_standings": {
     "status": "Verified current workbook snapshot",
     "source": "https://docs.google.com/spreadsheets/d/1qIeNctfnGJqHSkHmtyti9HIZMgQjTw7EoAg8aGLzwZs/edit",
-    "captured_at": "2026-12-27T15:04:47.145Z",
+    "captured_at": "2026-12-28T14:59:56.265Z",
     "playing_season": 1990,
     "draft_year": 1991,
     "league_id": 146049,
