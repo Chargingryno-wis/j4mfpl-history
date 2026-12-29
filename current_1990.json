@@ -1,7 +1,7 @@
 {
   "season_year": 1990,
   "lid": 146049,
-  "captured_at": "2026-12-28T14:59:56.265Z",
+  "captured_at": "2026-12-29T15:03:29.971Z",
   "teams": [
     {
       "season_year": 1990,
@@ -1774,7 +1774,7 @@
       "team": "Baltimore Orioles",
       "owner": "sim_jedi",
       "holders": [
-        "BAL",
+        "TEX",
         "BAL",
         "BAL",
         "BAL",
@@ -2009,7 +2009,7 @@
       "owner": "coldfoot",
       "holders": [
         "PIT",
-        "STL",
+        "TOR",
         "PIT",
         "PIT",
         "PIT",
@@ -2060,9 +2060,9 @@
       "team": "Texas Rangers",
       "owner": "frazzman80",
       "holders": [
+        "BAL",
         "TEX",
-        "TEX",
-        "TEX",
+        "BAL",
         "CLE",
         "TEX",
         "TEX"
@@ -2083,7 +2083,7 @@
     }
   ],
   "rights_review": {
-    "reviewed_at": "2026-12-28",
+    "reviewed_at": "2026-12-29",
     "source": "https://www.whatifsports.com/mlb-l/trade_history.asp?cLID=146049",
     "confirmed_updates": [
       {
@@ -2320,6 +2320,38 @@
         "holder": "CHI",
         "status": "Commissioner1991 board reviewed December27 credits BOS1991 fifth to CHI in both holdings and selection5.13. Underlying agreement not independently located; posted holding retained.",
         "source": "https://www.whatifsports.com/forums/Posts.aspx?topicID=551688&page=1"
+      },
+      {
+        "deal_id": "forum-2026-12-28-TOR-STL-Hollins",
+        "original": "PIT",
+        "round": 2,
+        "holder": "TOR",
+        "status": "Confirmed December28 by coldfoot and kermit: PIT1991 second STL to TOR with Milton Thompson and STL1992 second/third for Hollins,Felder and TOR1992 fourth.",
+        "source": "https://www.whatifsports.com/forums/Posts.aspx?topicID=530517&page=97"
+      },
+      {
+        "deal_id": "forum-2026-12-28-TEX-BAL-Zeile",
+        "original": "TEX",
+        "round": 1,
+        "holder": "BAL",
+        "status": "Confirmed December28 by frazzman80 and sim_jedi: TEX1.8 and TEX1991 third plus TEX1992 fourth to BAL for Todd Zeile,BAL1.23 and BAL1992 second. Raw proposal calls Texas third3.23;original TEX third identified by ownership.",
+        "source": "https://www.whatifsports.com/forums/Posts.aspx?topicID=530517&page=98"
+      },
+      {
+        "deal_id": "forum-2026-12-28-TEX-BAL-Zeile",
+        "original": "TEX",
+        "round": 3,
+        "holder": "BAL",
+        "status": "Confirmed December28: TEX1991 third to BAL in Zeile exchange;source labels3.23 retained.",
+        "source": "https://www.whatifsports.com/forums/Posts.aspx?topicID=530517&page=98"
+      },
+      {
+        "deal_id": "forum-2026-12-28-TEX-BAL-Zeile",
+        "original": "BAL",
+        "round": 1,
+        "holder": "TEX",
+        "status": "Confirmed December28: BAL1991 first1.23 to TEX in Zeile exchange.",
+        "source": "https://www.whatifsports.com/forums/Posts.aspx?topicID=530517&page=98"
       }
     ],
     "disputes": [],
@@ -2353,9 +2385,26 @@
       "Commissioner1991 board reviewed December27 credits BOS1991 fifth to CHI in both holdings and selection5.13. Underlying agreement not independently located; posted holding retained.",
       "Confirmed December26 by frazzman80 and The_Creeper: HOU/San Diego1992 fourth to TEX for Jack Armstrong.",
       "Confirmed December27 by chargingryno and just4me: NYE1992 first to CHI in the BOS-first exchange.",
-      "Confirmed December27: NYE1991 seventh to CHI in the BOS-first exchange; commissioner board lists7.2 NYE>CHI. This later-round right is outside the baseline R1–R6 matrix. Offseason agreements do not establish current1990 WIS roster membership."
+      "Confirmed December27: NYE1991 seventh to CHI in the BOS-first exchange; commissioner board lists7.2 NYE>CHI. This later-round right is outside the baseline R1–R6 matrix. Offseason agreements do not establish current1990 WIS roster membership.",
+      "Confirmed December28 by coldfoot and kermit: PIT1991 second STL to TOR with Milton Thompson and STL1992 second/third for Hollins,Felder and TOR1992 fourth.",
+      "Confirmed December28 by frazzman80 and sim_jedi: TEX1.8 and TEX1991 third plus TEX1992 fourth to BAL for Todd Zeile,BAL1.23 and BAL1992 second. Raw proposal calls Texas third3.23;original TEX third identified by ownership.",
+      "Confirmed December28: TEX1991 third to BAL in Zeile exchange;source labels3.23 retained.",
+      "Confirmed December28: BAL1991 first1.23 to TEX in Zeile exchange.",
+      "Confirmed December28: STL1992 second and third to TOR in Hollins/Felder exchange.",
+      "Confirmed December28: STL1992 third to TOR.",
+      "Confirmed December28: TOR1992 fourth to STL.",
+      "Confirmed December28: TEX1992 fourth to BAL in Zeile exchange.",
+      "Confirmed December28: BAL1992 second to TEX in Zeile exchange.",
+      "December29 Chicago proposes Kelly Gruber to BAL for BAL1991 third3.2;reviewed thread has no sim_jedi confirmation yet. BALthird remains BAL pending confirmation."
     ],
-    "pending": [],
+    "pending": [
+      {
+        "deal_id": "forum-2026-12-29-CHI-BAL-Gruber",
+        "status": "Pending counterparty confirmation",
+        "note": "December29 Chicago proposes Kelly Gruber to BAL for BAL1991 third3.2;reviewed thread has no sim_jedi confirmation yet. BALthird remains BAL pending confirmation.",
+        "source": "https://www.whatifsports.com/forums/Posts.aspx?topicID=530517&page=98"
+      }
+    ],
     "future_rights": [
       {
         "deal_id": "forum-2026-12-21-NYN-CHI-fourths",
@@ -2392,11 +2441,56 @@
         "holder": "CHI",
         "status": "Confirmed December27 by chargingryno and just4me: NYE1992 first to CHI in the BOS-first exchange.",
         "source": "https://www.whatifsports.com/forums/Posts.aspx?topicID=530517&page=97"
+      },
+      {
+        "deal_id": "forum-2026-12-28-TOR-STL-Hollins",
+        "draft_year": 1992,
+        "original": "STL",
+        "round": 2,
+        "holder": "TOR",
+        "status": "Confirmed December28: STL1992 second and third to TOR in Hollins/Felder exchange.",
+        "source": "https://www.whatifsports.com/forums/Posts.aspx?topicID=530517&page=97"
+      },
+      {
+        "deal_id": "forum-2026-12-28-TOR-STL-Hollins",
+        "draft_year": 1992,
+        "original": "STL",
+        "round": 3,
+        "holder": "TOR",
+        "status": "Confirmed December28: STL1992 third to TOR.",
+        "source": "https://www.whatifsports.com/forums/Posts.aspx?topicID=530517&page=97"
+      },
+      {
+        "deal_id": "forum-2026-12-28-TOR-STL-Hollins",
+        "draft_year": 1992,
+        "original": "TOR",
+        "round": 4,
+        "holder": "STL",
+        "status": "Confirmed December28: TOR1992 fourth to STL.",
+        "source": "https://www.whatifsports.com/forums/Posts.aspx?topicID=530517&page=97"
+      },
+      {
+        "deal_id": "forum-2026-12-28-TEX-BAL-Zeile",
+        "draft_year": 1992,
+        "original": "TEX",
+        "round": 4,
+        "holder": "BAL",
+        "status": "Confirmed December28: TEX1992 fourth to BAL in Zeile exchange.",
+        "source": "https://www.whatifsports.com/forums/Posts.aspx?topicID=530517&page=98"
+      },
+      {
+        "deal_id": "forum-2026-12-28-TEX-BAL-Zeile",
+        "draft_year": 1992,
+        "original": "BAL",
+        "round": 2,
+        "holder": "TEX",
+        "status": "Confirmed December28: BAL1992 second to TEX in Zeile exchange.",
+        "source": "https://www.whatifsports.com/forums/Posts.aspx?topicID=530517&page=98"
       }
     ],
     "posted_first_round": {
       "source": "https://www.whatifsports.com/forums/Posts.aspx?topicID=551688&page=1",
-      "reviewed_at": "2026-12-28",
+      "reviewed_at": "2026-12-29",
       "rows": [
         {
           "position": 1,
@@ -2496,10 +2590,10 @@
           "earned_owner": "frazzman80",
           "score": 5.6191,
           "wins": 100,
-          "chain": "TEX",
-          "holder": "TEX",
-          "owner": "frazzman80",
-          "player": "",
+          "chain": "TEX>BAL",
+          "holder": "BAL",
+          "owner": "sim_jedi",
+          "player": "Darryl Kile (P)",
           "time": "11:30 AM"
         },
         {
@@ -2512,7 +2606,7 @@
           "chain": "DET>CHI>BOS",
           "holder": "BOS",
           "owner": "barracuda3",
-          "player": "",
+          "player": "Jeff Fassero (P)",
           "time": "12:00 PM"
         },
         {
@@ -2629,7 +2723,7 @@
           "chain": "STL",
           "holder": "STL",
           "owner": "kermit",
-          "player": "",
+          "player": "LAST PICK",
           "time": "4:30 PM"
         },
         {
@@ -2691,9 +2785,9 @@
           "earned_owner": "sim_jedi",
           "score": -29.4839,
           "wins": 57,
-          "chain": "BAL>CHI>BAL",
-          "holder": "BAL",
-          "owner": "sim_jedi",
+          "chain": "BAL>CHI>BAL>TEX",
+          "holder": "TEX",
+          "owner": "frazzman80",
           "player": "",
           "time": "7:00 PM"
         },
@@ -5794,7 +5888,7 @@
   "formula_standings": {
     "status": "Verified current workbook snapshot",
     "source": "https://docs.google.com/spreadsheets/d/1qIeNctfnGJqHSkHmtyti9HIZMgQjTw7EoAg8aGLzwZs/edit",
-    "captured_at": "2026-12-28T14:59:56.265Z",
+    "captured_at": "2026-12-29T15:03:29.971Z",
     "playing_season": 1990,
     "draft_year": 1991,
     "league_id": 146049,
