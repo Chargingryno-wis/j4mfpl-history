@@ -1,7 +1,7 @@
 {
   "season_year": 1990,
   "lid": 146049,
-  "captured_at": "2026-12-29T15:03:29.971Z",
+  "captured_at": "2026-12-30T15:04:11.347Z",
   "teams": [
     {
       "season_year": 1990,
@@ -1776,7 +1776,7 @@
       "holders": [
         "TEX",
         "BAL",
-        "BAL",
+        "CHI",
         "BAL",
         "SFQ",
         "BAL"
@@ -2083,7 +2083,7 @@
     }
   ],
   "rights_review": {
-    "reviewed_at": "2026-12-29",
+    "reviewed_at": "2026-12-30",
     "source": "https://www.whatifsports.com/mlb-l/trade_history.asp?cLID=146049",
     "confirmed_updates": [
       {
@@ -2352,6 +2352,14 @@
         "holder": "TEX",
         "status": "Confirmed December28: BAL1991 first1.23 to TEX in Zeile exchange.",
         "source": "https://www.whatifsports.com/forums/Posts.aspx?topicID=530517&page=98"
+      },
+      {
+        "deal_id": "forum-2026-12-29-CHI-BAL-Gruber",
+        "original": "BAL",
+        "round": 3,
+        "holder": "CHI",
+        "status": "Confirmed December29 at10:56AM by sim_jedi: BAL1991 third3.2 to CHI for Kelly Gruber. Prior confirmation hold removed;offseason agreement does not establish current1990 WIS roster membership.",
+        "source": "https://www.whatifsports.com/forums/Posts.aspx?topicID=530517&page=98#l_13044819"
       }
     ],
     "disputes": [],
@@ -2395,16 +2403,9 @@
       "Confirmed December28: TOR1992 fourth to STL.",
       "Confirmed December28: TEX1992 fourth to BAL in Zeile exchange.",
       "Confirmed December28: BAL1992 second to TEX in Zeile exchange.",
-      "December29 Chicago proposes Kelly Gruber to BAL for BAL1991 third3.2;reviewed thread has no sim_jedi confirmation yet. BALthird remains BAL pending confirmation."
+      "Confirmed December29 at10:56AM by sim_jedi: BAL1991 third3.2 to CHI for Kelly Gruber. Prior confirmation hold removed;offseason agreement does not establish current1990 WIS roster membership."
     ],
-    "pending": [
-      {
-        "deal_id": "forum-2026-12-29-CHI-BAL-Gruber",
-        "status": "Pending counterparty confirmation",
-        "note": "December29 Chicago proposes Kelly Gruber to BAL for BAL1991 third3.2;reviewed thread has no sim_jedi confirmation yet. BALthird remains BAL pending confirmation.",
-        "source": "https://www.whatifsports.com/forums/Posts.aspx?topicID=530517&page=98"
-      }
-    ],
+    "pending": [],
     "future_rights": [
       {
         "deal_id": "forum-2026-12-21-NYN-CHI-fourths",
@@ -2490,7 +2491,7 @@
     ],
     "posted_first_round": {
       "source": "https://www.whatifsports.com/forums/Posts.aspx?topicID=551688&page=1",
-      "reviewed_at": "2026-12-29",
+      "reviewed_at": "2026-12-30",
       "rows": [
         {
           "position": 1,
@@ -2512,7 +2513,7 @@
           "earned_owner": "barracuda3",
           "score": 18.0552,
           "wins": 99,
-          "chain": "BOS>CHI>NYE",
+          "chain": "NYE<CHI<BOS",
           "holder": "NYE",
           "owner": "just4me",
           "player": "Jeff Bagwell (1B)",
@@ -2564,7 +2565,7 @@
           "earned_owner": "just4me",
           "score": 8.3537,
           "wins": 78,
-          "chain": "NYE>CHI",
+          "chain": "CHI<NYE",
           "holder": "CHI",
           "owner": "chargingryno",
           "player": "Chuck Knoblauch (2B)",
@@ -2590,7 +2591,7 @@
           "earned_owner": "frazzman80",
           "score": 5.6191,
           "wins": 100,
-          "chain": "TEX>BAL",
+          "chain": "BAL<TEX",
           "holder": "BAL",
           "owner": "sim_jedi",
           "player": "Darryl Kile (P)",
@@ -2603,7 +2604,7 @@
           "earned_owner": "harrelson",
           "score": 5.1532,
           "wins": 75,
-          "chain": "DET>CHI>BOS",
+          "chain": "BOS<CHI<DET",
           "holder": "BOS",
           "owner": "barracuda3",
           "player": "Jeff Fassero (P)",
@@ -2619,7 +2620,7 @@
           "chain": "CLE",
           "holder": "CLE",
           "owner": "harrelson",
-          "player": "",
+          "player": "Mike Bordick (SS)",
           "time": "12:30 PM"
         },
         {
@@ -2632,7 +2633,7 @@
           "chain": "PHI",
           "holder": "PHI",
           "owner": "cpdpoet",
-          "player": "",
+          "player": "Juan Guzman (P)",
           "time": "1:00 PM"
         },
         {
@@ -2642,10 +2643,10 @@
           "earned_owner": "chargingryno",
           "score": 1.9477,
           "wins": 97,
-          "chain": "CHI>BOS",
+          "chain": "BOS<CHI",
           "holder": "BOS",
           "owner": "barracuda3",
-          "player": "",
+          "player": "Luis Gonzalez (OF)",
           "time": "1:30 PM"
         },
         {
@@ -2658,7 +2659,7 @@
           "chain": "OAK",
           "holder": "OAK",
           "owner": "duhbigcat",
-          "player": "",
+          "player": "Mo Vaughn (1B)",
           "time": "2:00 PM"
         },
         {
@@ -2785,7 +2786,7 @@
           "earned_owner": "sim_jedi",
           "score": -29.4839,
           "wins": 57,
-          "chain": "BAL>CHI>BAL>TEX",
+          "chain": "TEX<BAL<CHI<BAL",
           "holder": "TEX",
           "owner": "frazzman80",
           "player": "",
@@ -2798,7 +2799,7 @@
           "earned_owner": "Ribbentrop",
           "score": -34.6889,
           "wins": 60,
-          "chain": "KCM>CHI>SEA",
+          "chain": "SEA<CHI<KCM",
           "holder": "SEA",
           "owner": "Pi_Kapp",
           "player": "",
@@ -5888,7 +5889,7 @@
   "formula_standings": {
     "status": "Verified current workbook snapshot",
     "source": "https://docs.google.com/spreadsheets/d/1qIeNctfnGJqHSkHmtyti9HIZMgQjTw7EoAg8aGLzwZs/edit",
-    "captured_at": "2026-12-29T15:03:29.971Z",
+    "captured_at": "2026-12-30T15:04:11.347Z",
     "playing_season": 1990,
     "draft_year": 1991,
     "league_id": 146049,
