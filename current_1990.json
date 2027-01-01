@@ -1,7 +1,7 @@
 {
   "season_year": 1990,
   "lid": 146049,
-  "captured_at": "2026-12-30T15:04:11.347Z",
+  "captured_at": "2027-01-01T14:57:48.577Z",
   "teams": [
     {
       "season_year": 1990,
@@ -1775,7 +1775,7 @@
       "owner": "sim_jedi",
       "holders": [
         "TEX",
-        "BAL",
+        "CHC",
         "CHI",
         "BAL",
         "SFQ",
@@ -1800,7 +1800,7 @@
       "team": "Chicago Cornhuskers",
       "owner": "wgasa",
       "holders": [
-        "CHC",
+        "BAL",
         "CHC",
         "SEA",
         "CHC",
@@ -1956,7 +1956,7 @@
       "team": "New York Times",
       "owner": "Trentonjoe",
       "holders": [
-        "NYT",
+        "PIT",
         "NYT",
         "NYT",
         "NYT",
@@ -2050,7 +2050,7 @@
         "STL",
         "STL",
         "STL",
-        "PIT",
+        "NYT",
         "STL",
         "STL"
       ]
@@ -2083,7 +2083,7 @@
     }
   ],
   "rights_review": {
-    "reviewed_at": "2026-12-30",
+    "reviewed_at": "2027-01-01",
     "source": "https://www.whatifsports.com/mlb-l/trade_history.asp?cLID=146049",
     "confirmed_updates": [
       {
@@ -2360,6 +2360,38 @@
         "holder": "CHI",
         "status": "Confirmed December29 at10:56AM by sim_jedi: BAL1991 third3.2 to CHI for Kelly Gruber. Prior confirmation hold removed;offseason agreement does not establish current1990 WIS roster membership.",
         "source": "https://www.whatifsports.com/forums/Posts.aspx?topicID=530517&page=98#l_13044819"
+      },
+      {
+        "deal_id": "forum-2026-12-30-NYT-PIT-first",
+        "original": "NYT",
+        "round": 1,
+        "holder": "PIT",
+        "status": "Confirmed December30 by Trentonjoe and coldfoot: NYT1.16 to PIT for PIT1992 first and STL1991 fourth4.10 previously held by PIT. Duplicate acceptance posts are one economic deal. Offseason rights do not establish current1990 roster membership.",
+        "source": "https://www.whatifsports.com/forums/Posts.aspx?topicID=530517&page=98"
+      },
+      {
+        "deal_id": "forum-2026-12-30-NYT-PIT-first",
+        "original": "STL",
+        "round": 4,
+        "holder": "NYT",
+        "status": "Confirmed December30: STL1991 fourth4.10 PIT to NYT; Trentonjoe clarifies4.10 and commissioner board posts NYT<PIT<STL. PIT own fourth4.5 remains PIT.",
+        "source": "https://www.whatifsports.com/forums/Posts.aspx?topicID=530517&page=98"
+      },
+      {
+        "deal_id": "forum-2026-12-30-BAL-CHC-picks",
+        "original": "CHC",
+        "round": 1,
+        "holder": "BAL",
+        "status": "CHC1991 first1.17 to BAL; Baltimore posted Frank Castillo at this slot. Commissioner board reviewed January1 corroborates December30 sim_jedi announcement; wgasa reciprocal forum confirmation was not located. Recorded as commissioner-posted holdings, not reciprocal confirmation or live WIS execution.",
+        "source": "https://www.whatifsports.com/forums/Posts.aspx?topicID=551688&page=1"
+      },
+      {
+        "deal_id": "forum-2026-12-30-BAL-CHC-picks",
+        "original": "BAL",
+        "round": 2,
+        "holder": "CHC",
+        "status": "BAL1991 second2.02 to CHC. Commissioner board reviewed January1 corroborates December30 sim_jedi announcement; wgasa reciprocal forum confirmation was not located. Recorded as commissioner-posted holdings, not reciprocal confirmation or live WIS execution.",
+        "source": "https://www.whatifsports.com/forums/Posts.aspx?topicID=551688&page=1"
       }
     ],
     "disputes": [],
@@ -2403,7 +2435,14 @@
       "Confirmed December28: TOR1992 fourth to STL.",
       "Confirmed December28: TEX1992 fourth to BAL in Zeile exchange.",
       "Confirmed December28: BAL1992 second to TEX in Zeile exchange.",
-      "Confirmed December29 at10:56AM by sim_jedi: BAL1991 third3.2 to CHI for Kelly Gruber. Prior confirmation hold removed;offseason agreement does not establish current1990 WIS roster membership."
+      "Confirmed December29 at10:56AM by sim_jedi: BAL1991 third3.2 to CHI for Kelly Gruber. Prior confirmation hold removed;offseason agreement does not establish current1990 WIS roster membership.",
+      "Confirmed December30 by Trentonjoe and coldfoot: NYT1.16 to PIT for PIT1992 first and STL1991 fourth4.10 previously held by PIT. Duplicate acceptance posts are one economic deal. Offseason rights do not establish current1990 roster membership.",
+      "Confirmed December30: STL1991 fourth4.10 PIT to NYT; Trentonjoe clarifies4.10 and commissioner board posts NYT<PIT<STL. PIT own fourth4.5 remains PIT.",
+      "Confirmed December30: PIT1992 first to NYT in NYT1.16 exchange; separate future-season right.",
+      "CHC1991 first1.17 to BAL; Baltimore posted Frank Castillo at this slot. Commissioner board reviewed January1 corroborates December30 sim_jedi announcement; wgasa reciprocal forum confirmation was not located. Recorded as commissioner-posted holdings, not reciprocal confirmation or live WIS execution.",
+      "BAL1991 second2.02 to CHC. Commissioner board reviewed January1 corroborates December30 sim_jedi announcement; wgasa reciprocal forum confirmation was not located. Recorded as commissioner-posted holdings, not reciprocal confirmation or live WIS execution.",
+      "CHI1992 fourth CHC to BAL; prior Bankhead transfer CHI to CHC remains in chain. Commissioner board reviewed January1 corroborates December30 sim_jedi announcement; wgasa reciprocal forum confirmation was not located. Recorded as commissioner-posted holdings, not reciprocal confirmation or live WIS execution.",
+      "BAL1992 third to CHC. Commissioner board reviewed January1 corroborates December30 sim_jedi announcement; wgasa reciprocal forum confirmation was not located. Recorded as commissioner-posted holdings, not reciprocal confirmation or live WIS execution."
     ],
     "pending": [],
     "future_rights": [
@@ -2487,11 +2526,38 @@
         "holder": "TEX",
         "status": "Confirmed December28: BAL1992 second to TEX in Zeile exchange.",
         "source": "https://www.whatifsports.com/forums/Posts.aspx?topicID=530517&page=98"
+      },
+      {
+        "deal_id": "forum-2026-12-30-NYT-PIT-first",
+        "original": "PIT",
+        "round": 1,
+        "holder": "NYT",
+        "status": "Confirmed December30: PIT1992 first to NYT in NYT1.16 exchange; separate future-season right.",
+        "source": "https://www.whatifsports.com/forums/Posts.aspx?topicID=530517&page=98",
+        "draft_year": 1992
+      },
+      {
+        "deal_id": "forum-2026-12-30-BAL-CHC-picks",
+        "original": "CHI",
+        "round": 4,
+        "holder": "BAL",
+        "status": "CHI1992 fourth CHC to BAL; prior Bankhead transfer CHI to CHC remains in chain. Commissioner board reviewed January1 corroborates December30 sim_jedi announcement; wgasa reciprocal forum confirmation was not located. Recorded as commissioner-posted holdings, not reciprocal confirmation or live WIS execution.",
+        "source": "https://www.whatifsports.com/forums/Posts.aspx?topicID=551688&page=1",
+        "draft_year": 1992
+      },
+      {
+        "deal_id": "forum-2026-12-30-BAL-CHC-picks",
+        "original": "BAL",
+        "round": 3,
+        "holder": "CHC",
+        "status": "BAL1992 third to CHC. Commissioner board reviewed January1 corroborates December30 sim_jedi announcement; wgasa reciprocal forum confirmation was not located. Recorded as commissioner-posted holdings, not reciprocal confirmation or live WIS execution.",
+        "source": "https://www.whatifsports.com/forums/Posts.aspx?topicID=551688&page=1",
+        "draft_year": 1992
       }
     ],
     "posted_first_round": {
       "source": "https://www.whatifsports.com/forums/Posts.aspx?topicID=551688&page=1",
-      "reviewed_at": "2026-12-30",
+      "reviewed_at": "2027-01-01",
       "rows": [
         {
           "position": 1,
@@ -2672,7 +2738,7 @@
           "chain": "SEA",
           "holder": "SEA",
           "owner": "Pi_Kapp",
-          "player": "",
+          "player": "Andy Ashby (P)",
           "time": "2:30 PM"
         },
         {
@@ -2685,7 +2751,7 @@
           "chain": "PIT",
           "holder": "PIT",
           "owner": "coldfoot",
-          "player": "",
+          "player": "Wilson Alvarez (P)",
           "time": "3:00 PM"
         },
         {
@@ -2695,10 +2761,10 @@
           "earned_owner": "Trentonjoe",
           "score": -2.8491,
           "wins": 100,
-          "chain": "NYT",
-          "holder": "NYT",
-          "owner": "Trentonjoe",
-          "player": "",
+          "chain": "PIT<NYT",
+          "holder": "PIT",
+          "owner": "coldfoot",
+          "player": "Dean Palmer (3B)",
           "time": "3:30 PM"
         },
         {
@@ -2708,10 +2774,10 @@
           "earned_owner": "wgasa",
           "score": -2.9001,
           "wins": 95,
-          "chain": "CHC",
-          "holder": "CHC",
-          "owner": "wgasa",
-          "player": "",
+          "chain": "BAL<CHC",
+          "holder": "BAL",
+          "owner": "sim_jedi",
+          "player": "Frank Castillo (P)",
           "time": "4:00 PM"
         },
         {
@@ -2724,7 +2790,7 @@
           "chain": "STL",
           "holder": "STL",
           "owner": "kermit",
-          "player": "LAST PICK",
+          "player": "Dave Burba (P) - LAST PICK",
           "time": "4:30 PM"
         },
         {
@@ -2737,7 +2803,7 @@
           "chain": "LAB",
           "holder": "LAB",
           "owner": "sinatra",
-          "player": "",
+          "player": "Rheal Cormier (P)",
           "time": "5:00 PM"
         },
         {
@@ -5889,7 +5955,7 @@
   "formula_standings": {
     "status": "Verified current workbook snapshot",
     "source": "https://docs.google.com/spreadsheets/d/1qIeNctfnGJqHSkHmtyti9HIZMgQjTw7EoAg8aGLzwZs/edit",
-    "captured_at": "2026-12-30T15:04:11.347Z",
+    "captured_at": "2027-01-01T14:57:48.577Z",
     "playing_season": 1990,
     "draft_year": 1991,
     "league_id": 146049,
